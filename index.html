@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FolderFlow — Support &amp; Privacy</title>
+<meta name="description" content="Support and Privacy Policy for FolderFlow, the Quick Look folder & archive previewer for macOS. No data collected — everything stays on your Mac." />
+<style>
+  :root{
+    --indigo:#4f46e5; --violet:#7c3aed; --cyan:#22d3ee;
+    --ink:#0f1024; --body:#3a3a55; --muted:#6b6b86;
+    --card:#ffffff; --line:#ececf6; --bg:#f6f5fb;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--body);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--violet); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:760px; margin:0 auto; padding:0 22px}
+  /* Hero */
+  header.hero{
+    background:linear-gradient(135deg,var(--indigo) 0%,var(--violet) 55%,#9333ea 100%);
+    color:#fff; padding:60px 0 86px; position:relative; overflow:hidden;
+  }
+  header.hero::after{
+    content:""; position:absolute; inset:0;
+    background:radial-gradient(620px 320px at 80% -10%,rgba(34,211,238,.30),transparent 60%);
+    pointer-events:none;
+  }
+  .brand{display:flex; align-items:center; gap:13px; margin-bottom:28px}
+  .glyph{
+    width:46px;height:46px;border-radius:12px;flex:0 0 auto;
+    background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.28);
+    display:grid;place-items:center; font-size:23px;
+    box-shadow:0 8px 24px rgba(0,0,0,.18);
+  }
+  .brand b{font-size:18px;font-weight:650;letter-spacing:-.2px}
+  .brand span{display:block;font-size:12.5px;opacity:.82;font-weight:430;margin-top:1px}
+  .hero h1{margin:0;font-size:38px;line-height:1.1;font-weight:720;letter-spacing:-.9px}
+  .hero p{margin:14px 0 0;font-size:17px;max-width:560px;opacity:.92}
+  /* Sticky tab nav */
+  nav.tabs{position:sticky; top:0; z-index:20; background:rgba(255,255,255,.82);
+    backdrop-filter:saturate(180%) blur(14px); -webkit-backdrop-filter:saturate(180%) blur(14px);
+    border-bottom:1px solid var(--line)}
+  nav.tabs .wrap{display:flex; gap:6px; padding-top:8px; padding-bottom:8px}
+  nav.tabs a{
+    flex:1; text-align:center; padding:11px 14px; border-radius:11px; font-weight:600;
+    color:var(--muted); font-size:15px;
+  }
+  nav.tabs a.active, nav.tabs a:hover{
+    color:#fff; text-decoration:none;
+    background:linear-gradient(135deg,var(--indigo),var(--violet));
+    box-shadow:0 10px 22px -12px rgba(99,52,229,.6);
+  }
+  main{margin-top:-46px;position:relative;z-index:2;padding-bottom:30px}
+  .section-head{margin:34px 0 4px; padding-top:8px}
+  .section-head h2.big{color:var(--ink); font-size:27px; letter-spacing:-.6px; margin:0}
+  .section-head p{margin:6px 0 0; color:var(--muted)}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:28px 30px; box-shadow:0 18px 50px -24px rgba(40,30,90,.30); margin-top:18px;
+  }
+  .tldr{border-left:4px solid var(--cyan)}
+  .tldr strong{color:var(--ink)}
+  h3{color:var(--ink);font-size:20px;letter-spacing:-.4px;margin:4px 0 12px}
+  h3 .em{font-size:17px;margin-right:8px}
+  p{margin:0 0 14px}
+  ul{margin:0 0 6px;padding-left:20px} li{margin:7px 0}
+  code{background:#f1f0fb;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:13.5px}
+  /* FAQ */
+  details{border:1px solid var(--line);border-radius:14px;padding:2px 18px;margin:10px 0;background:#fbfbff}
+  details[open]{background:#fff;box-shadow:0 8px 26px -20px rgba(40,30,90,.4)}
+  summary{cursor:pointer;font-weight:600;color:var(--ink);padding:14px 0;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--violet);font-size:22px;font-weight:600;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p, details ol{margin:0 0 16px;color:var(--body)} details ol{padding-left:20px}
+  /* Contact */
+  .contact{background:linear-gradient(135deg,#f3f1ff,#ffffff); border:1px solid #e6e2fb; text-align:center}
+  .contact p{max-width:520px;margin:0 auto 22px;color:var(--body)}
+  .btn{
+    appearance:none;border:0;cursor:pointer;font:inherit;font-weight:650;
+    display:inline-flex;align-items:center;gap:10px;
+    padding:15px 30px;border-radius:14px;color:#fff;font-size:16px;
+    background:linear-gradient(135deg,var(--indigo),var(--violet));
+    box-shadow:0 14px 30px -12px rgba(99,52,229,.65);
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .btn:hover{transform:translateY(-1px);box-shadow:0 18px 34px -12px rgba(99,52,229,.7);text-decoration:none}
+  .btn:active{transform:translateY(0)}
+  .reveal{margin-top:18px;min-height:30px}
+  .reveal a{display:inline-flex;align-items:center;gap:8px;font-weight:650;font-size:17px;color:var(--ink);
+    background:#fff;border:1px solid #e0dcf6;border-radius:12px;padding:11px 18px}
+  .hint{margin-top:14px;font-size:13.5px;color:var(--muted)}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--muted)}
+  /* Privacy table */
+  .grid{width:100%;border-collapse:collapse;margin:6px 0 4px;font-size:14.5px}
+  .grid th,.grid td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  .grid th{color:var(--muted);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.4px}
+  .pill{display:inline-block;font-size:12px;font-weight:650;padding:3px 9px;border-radius:999px}
+  .no{background:#e9fbf2;color:#0a8a4f}
+  .badge-row{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 2px}
+  .badge{background:#f1f0fb;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14px;font-weight:560;color:var(--ink)}
+  .badge em{font-style:normal;color:var(--violet)}
+  .updated{display:inline-block;font-size:13px;color:var(--muted);margin-top:2px}
+  footer{border-top:1px solid var(--line);padding:26px 0 50px;color:var(--muted);font-size:13.5px;text-align:center}
+  footer a{margin:0 9px}
+  @media(max-width:560px){.hero h1{font-size:30px}.card{padding:24px 22px}.section-head h2.big{font-size:23px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <div class="glyph">🗂️</div>
+      <div><b>FolderFlow</b><span>Quick Look folder &amp; archive preview</span></div>
+    </div>
+    <h1>Support &amp; Privacy</h1>
+    <p>Peek inside any folder or archive with the Space bar. Here's how to get help — and exactly what we do with your data (nothing).</p>
+  </div>
+</header>
+
+<nav class="tabs">
+  <div class="wrap">
+    <a href="#support" class="active" id="tab-support">Support</a>
+    <a href="#privacy" id="tab-privacy">Privacy Policy</a>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
+
+    <!-- ===================== SUPPORT ===================== -->
+    <div class="section-head" id="support">
+      <h2 class="big">Support</h2>
+      <p>FAQs, troubleshooting, and a direct line to us.</p>
+    </div>
+
+    <section class="card">
+      <h3><span class="em">⚡</span>Getting started</h3>
+      <details open>
+        <summary>How do I turn FolderFlow on?</summary>
+        <p>FolderFlow works through a Quick Look extension. Open
+        <strong>System Settings ▸ General ▸ Login Items &amp; Extensions ▸ Quick Look</strong>
+        and switch <strong>FolderFlow</strong> on. Then select any folder or archive in Finder and
+        press the <strong>Space bar</strong> — you'll see a rich, browsable preview.</p>
+      </details>
+      <details>
+        <summary>Which files can it preview?</summary>
+        <p>Folders, plus <code>.zip</code>, <code>.tar</code>, <code>.tar.gz</code>/<code>.tgz</code>,
+        and <code>.gz</code> archives. You can browse the contents, expand nested folders, sort by
+        name/kind/size/date, and copy paths — all without extracting anything.</p>
+      </details>
+    </section>
+
+    <section class="card">
+      <h3><span class="em">❓</span>Troubleshooting</h3>
+      <details>
+        <summary>Pressing Space doesn't show the new preview</summary>
+        <ol>
+          <li>Confirm FolderFlow is enabled under <strong>Login Items &amp; Extensions ▸ Quick Look</strong>.</li>
+          <li>Quit and reopen Finder (or log out and back in) so macOS reloads the extension.</li>
+          <li>Make sure you're pressing Space on a <em>folder or supported archive</em> — not a file type macOS already previews itself.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>Open / Reveal in Finder doesn't do anything from the preview</summary>
+        <p>That's expected. Apple's Quick Look sandbox doesn't permit launching or revealing files
+        from inside a preview, so FolderFlow offers <strong>Copy Path</strong> instead. Open the
+        companion app to use full Open / Reveal there.</p>
+      </details>
+      <details>
+        <summary>I upgraded to Pro but still see Free</summary>
+        <p>Open the FolderFlow app, go to <strong>About ▸ Membership</strong>, and tap
+        <strong>Restore Purchases</strong>. Make sure you're signed in with the same Apple Account
+        you bought with. If it still doesn't unlock, email us below and we'll sort it out fast.</p>
+      </details>
+    </section>
+
+    <section class="card">
+      <h3><span class="em">💼</span>FolderFlow Pro</h3>
+      <details>
+        <summary>What does Pro unlock?</summary>
+        <p>The Space-bar preview is free. <strong>Pro</strong> unlocks the full file list (no row
+        limit), deep auto-expansion of nested folders, showing hidden files, and revealing package
+        contents — plus every future Pro feature. Available as a one-time <strong>Lifetime</strong>
+        purchase or a <strong>Yearly</strong> plan with a 3-day free trial.</p>
+      </details>
+      <details>
+        <summary>How do I manage or cancel my subscription?</summary>
+        <p>Subscriptions are managed by Apple. Open
+        <a href="https://apps.apple.com/account/subscriptions">App Store ▸ your account ▸
+        Subscriptions</a>, or from the app: <strong>About ▸ Membership ▸ Manage</strong>. A Lifetime
+        purchase never expires — nothing to cancel.</p>
+      </details>
+    </section>
+
+    <!-- Contact: email hidden behind a button until revealed -->
+    <section class="card contact">
+      <h3 style="justify-content:center"><span class="em">✉️</span>Still need a hand?</h3>
+      <p>We usually reply within one business day. Click below to reveal our support address —
+      it's tucked behind a button to keep the spam bots away.</p>
+
+      <button class="btn" id="revealBtn" type="button" aria-controls="emailSlot" aria-expanded="false">
+        📨 Show support email
+      </button>
+
+      <div class="reveal" id="emailSlot" aria-live="polite"></div>
+      <p class="hint" id="hint">Prefer your own mail app? The button opens a pre-addressed message.</p>
+
+      <div class="meta">
+        <span class="chip">macOS 13 Ventura or later</span>
+        <span class="chip">Replies within ~1 business day</span>
+        <span class="chip">No account needed</span>
+      </div>
+    </section>
+
+    <!-- ===================== PRIVACY ===================== -->
+    <div class="section-head" id="privacy">
+      <h2 class="big">Privacy Policy</h2>
+      <p><span class="updated">Last updated: June 29, 2026</span></p>
+    </div>
+
+    <section class="card tldr">
+      <h3><span class="em">🔒</span>The short version</h3>
+      <p><strong>FolderFlow does not collect, store, transmit, sell, or share any personal
+      data.</strong> There is no account to create, no analytics, no tracking, no advertising,
+      and no servers. The app makes <strong>no network connections at all</strong>. Everything
+      you preview stays on your device.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="em">📦</span>What FolderFlow does</h3>
+      <p>FolderFlow adds a rich Quick Look preview for folders and archives in Finder. When you
+      select a folder or a <code>.zip</code>, <code>.tar</code>, <code>.gz</code> (and similar)
+      file and press the Space bar, FolderFlow reads its contents <em>locally</em> so it can show
+      you a clean, browsable list — names, kinds, sizes, and dates — without opening or extracting
+      anything. That reading happens on demand, in memory, and nothing about it is recorded or
+      sent anywhere.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="em">🧾</span>Data we handle — and where it stays</h3>
+      <table class="grid">
+        <thead><tr><th>Data</th><th>Why</th><th>Where it lives</th><th>Leaves your Mac?</th></tr></thead>
+        <tbody>
+          <tr><td>Folders &amp; archives you preview</td><td>To display their contents</td><td>Read in memory at preview time</td><td><span class="pill no">No</span></td></tr>
+          <tr><td>Your preferences (sort order, expansion depth, etc.)</td><td>To remember how you like previews</td><td>Local app-group container on your Mac</td><td><span class="pill no">No</span></td></tr>
+          <tr><td>Purchase status (Free / Pro)</td><td>To unlock Pro features you bought</td><td>Verified on-device by Apple's StoreKit</td><td><span class="pill no">No</span></td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:14px">FolderFlow requests <strong>no</strong> Full Disk Access, camera,
+      microphone, location, contacts, or photos. It uses macOS security-scoped access only for the
+      items you explicitly choose to preview.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="em">💳</span>Purchases</h3>
+      <p>FolderFlow Pro is sold through Apple's In-App Purchase system. All payment processing and
+      receipt validation are handled by Apple — FolderFlow never sees your name, email, or payment
+      details. Your purchase is governed by
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's standard
+      license terms</a> and
+      <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="em">📊</span>App Store privacy label</h3>
+      <p>This is what you'll see on FolderFlow's App Store page, and it's the whole truth:</p>
+      <div class="badge-row">
+        <span class="badge"><em>Data Not Collected</em></span>
+        <span class="badge">No tracking</span>
+        <span class="badge">No data linked to you</span>
+        <span class="badge">No third parties</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3><span class="em">👶</span>Children's privacy</h3>
+      <p>FolderFlow is rated 4+ and collects no data from anyone, including children. Because there
+      is no data on any server, there is nothing for us to access, export, or delete on your behalf —
+      removing the app removes everything it stored.</p>
+    </section>
+
+    <section class="card">
+      <h3><span class="em">✏️</span>Changes</h3>
+      <p>If this policy ever changes, we'll update the date above and note material changes in the
+      app's release notes. Privacy questions? Use the <a href="#support">Support</a> section above.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#support">Support</a> ·
+    <a href="#privacy">Privacy</a> ·
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms (EULA)</a>
+    <div style="margin-top:10px">© 2026 FolderFlow. Made for macOS.</div>
+  </div>
+</footer>
+
+<script>
+  // 1) Email assembled from parts (not in the HTML for scrapers); shown only after a click.
+  (function () {
+    var btn  = document.getElementById('revealBtn');
+    var slot = document.getElementById('emailSlot');
+    var hint = document.getElementById('hint');
+    var user = 'tanvir4talk+appsupport';
+    var dom  = 'gmail.com';
+    btn.addEventListener('click', function () {
+      var addr = user + '@' + dom;
+      var subject = encodeURIComponent('FolderFlow – Support Request');
+      var body = encodeURIComponent(
+        'Please describe what you need help with.\n\n' +
+        '— Tell us your macOS version and FolderFlow version (App ▸ About) if you can.\n\n'
+      );
+      slot.innerHTML =
+        '<a href="mailto:' + addr + '?subject=' + subject + '&body=' + body + '">📧 ' + addr + '</a>';
+      btn.setAttribute('aria-expanded', 'true');
+      btn.textContent = '✅ Tap the address to email us';
+      hint.textContent = 'You can also copy the address above into any mail app.';
+    });
+  })();
+
+  // 2) Highlight the sticky tab for whichever section is in view.
+  (function () {
+    var tabSupport = document.getElementById('tab-support');
+    var tabPrivacy = document.getElementById('tab-privacy');
+    var privacy = document.getElementById('privacy');
+    function sync() {
+      var atPrivacy = privacy.getBoundingClientRect().top <= 90;
+      tabPrivacy.classList.toggle('active', atPrivacy);
+      tabSupport.classList.toggle('active', !atPrivacy);
+    }
+    window.addEventListener('scroll', sync, { passive: true });
+    sync();
+  })();
+</script>
+</body>
+</html>
